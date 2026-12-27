@@ -1,10 +1,11 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>IP Address Finder</title>
+    <title>Post Office Application</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -19,21 +20,21 @@
         <div class="main">
 
             <div class="left">
-                <div class="intro">
-                    <h3>Post Office Application</h3>
-                    <p>This application allows you to get information about your IP address, location, and post offices near you.</p>
-                </div>
+                <h3>Post Office Application</h3>
+                <p>This application allows you to get information about your IP address, location and nearby post offices.</p>
 
                 <div class="illustration">
-                    <span>📍</span>
                     <span>🌍</span>
-                    <span>🏢</span>
+                    <span>📍</span>
+                    <span>🏤</span>
                 </div>
             </div>
 
             <div class="right">
-                <p>Your Current IP Address is: <b id="ipAddress">Loading...</b></p>
+                <p>Your Current IP Address is:</p>
+                <h3 id="ipAddress">Loading...</h3>
                 <button id="getStarted">Get Started</button>
+                <p id="error"></p>
             </div>
 
         </div>
@@ -41,12 +42,12 @@
         <div id="result" class="result">
 
             <div class="location-section">
-                <h3>Your Current Location</h3>
-                <iframe id="map" title="Your current location map"></iframe>
+                <h2>Your Current Location</h2>
+                <iframe id="map" title="User location map"></iframe>
             </div>
 
             <div class="information">
-                <h3>More Information About You</h3>
+                <h2>More Information About You</h2>
 
                 <div class="info-list">
                     <p>Time Zone: <span id="timezone"></span></p>
@@ -63,9 +64,13 @@
             </div>
 
             <div class="post-office-section">
-                <h3>Post Offices Near You</h3>
+                <h2>Post Offices Near You</h2>
 
-                <input type="text" id="search" placeholder="⌕  Search By Name">
+                <input
+                    type="text"
+                    id="search"
+                    placeholder="Search By Name or Branch Type"
+                >
 
                 <div id="postOfficeList" class="post-office-list"></div>
             </div>
