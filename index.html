@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IP Address Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="heading">
+            <h2>Before clicking button</h2>
+            <h2>After clicking button</h2>
+        </div>
+
+        <div class="main">
+
+            <div class="left">
+                <div class="intro">
+                    <h3>Post Office Application</h3>
+                    <p>This application allows you to get information about your IP address, location, and post offices near you.</p>
+                </div>
+
+                <div class="illustration">
+                    <span>📍</span>
+                    <span>🌍</span>
+                    <span>🏢</span>
+                </div>
+            </div>
+
+            <div class="right">
+                <p>Your Current IP Address is: <b id="ipAddress">Loading...</b></p>
+                <button id="getStarted">Get Started</button>
+            </div>
+
+        </div>
+
+        <div id="result" class="result">
+
+            <div class="location-section">
+                <h3>Your Current Location</h3>
+                <iframe id="map" title="Your current location map"></iframe>
+            </div>
+
+            <div class="information">
+                <h3>More Information About You</h3>
+
+                <div class="info-list">
+                    <p>Time Zone: <span id="timezone"></span></p>
+                    <p>Date And Time: <span id="dateTime"></span></p>
+                    <p>Pincode: <span id="pincode"></span></p>
+                    <p>Message: <span id="message"></span></p>
+                    <p>City: <span id="city"></span></p>
+                    <p>Region: <span id="region"></span></p>
+                    <p>Organization: <span id="organization"></span></p>
+                    <p>Hostname: <span id="hostname"></span></p>
+                    <p>Latitude: <span id="latitude"></span></p>
+                    <p>Longitude: <span id="longitude"></span></p>
+                </div>
+            </div>
+
+            <div class="post-office-section">
+                <h3>Post Offices Near You</h3>
+
+                <input type="text" id="search" placeholder="⌕  Search By Name">
+
+                <div id="postOfficeList" class="post-office-list"></div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

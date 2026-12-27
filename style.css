@@ -1,0 +1,193 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #1d1d1d;
+    color: white;
+    font-family: Arial, sans-serif;
+    padding: 30px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.heading {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.heading h2 {
+    font-size: 22px;
+    color: #aaa;
+    font-weight: 400;
+}
+
+.main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 300px;
+}
+
+.left {
+    background-color: black;
+    padding: 25px;
+    position: relative;
+}
+
+.intro h3 {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.intro p {
+    font-size: 11px;
+    color: #aaa;
+    max-width: 250px;
+    line-height: 1.5;
+}
+
+.illustration {
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    font-size: 55px;
+}
+
+.right {
+    background-color: #5b5b88;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.right p {
+    font-size: 14px;
+    text-align: center;
+}
+
+button {
+    background: transparent;
+    border: 1px solid #aaa;
+    color: white;
+    padding: 10px 25px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: white;
+    color: black;
+}
+
+.result {
+    display: none;
+    background-color: black;
+    max-width: 500px;
+    margin: 20px auto;
+}
+
+.location-section {
+    background-color: #5b5b88;
+    padding: 15px;
+    text-align: center;
+}
+
+.location-section h3,
+.information h3,
+.post-office-section h3 {
+    font-size: 18px;
+    font-weight: 400;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+#map {
+    width: 100%;
+    height: 220px;
+    border: none;
+}
+
+.information {
+    padding: 25px 15px;
+}
+
+.info-list {
+    font-size: 12px;
+    color: #aaa;
+    line-height: 2;
+}
+
+.info-list span {
+    color: white;
+}
+
+.post-office-section {
+    padding: 15px;
+}
+
+#search {
+    width: 100%;
+    padding: 12px;
+    background-color: black;
+    color: white;
+    border: 1px solid #777;
+    margin-bottom: 15px;
+    outline: none;
+}
+
+.post-office-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.post-card {
+    background-color: #5b5b88;
+    padding: 15px;
+    font-size: 12px;
+    line-height: 2;
+    overflow-wrap: anywhere;
+}
+
+.post-card p {
+    color: #ddd;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    .heading h2 {
+        font-size: 14px;
+    }
+
+    .main {
+        grid-template-columns: 1fr;
+    }
+
+    .left,
+    .right {
+        min-height: 200px;
+    }
+
+    .result {
+        width: 100%;
+    }
+
+    .post-office-list {
+        grid-template-columns: 1fr;
+    }
+}
